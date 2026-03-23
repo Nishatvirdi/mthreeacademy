@@ -34,22 +34,6 @@ Each team independently developed their module and ensured seamless integration 
 - Dashboard and navigation  
 - Core database design and integration  
 
-### 👥 Contributors
-| Name | Contribution | Email |
-|------|-------------|-------|
-| Hemant | Security, Frontend UI, CRUD, DB Design | hemantpatil17072004@gmail.com |
-| Abhishek | Staff Entity, DB Design | abishek09987@gmail.com |
-| Anurag Wande| Course Entity Design, CRUD | wandeanurag006@gmail.com |
-| Rohit | Frontend UI, Course & Staff CRUD | rohitmuchhal160703@gmail.com |
-
-### Individual Contributions
-- **Security & Database Design:** Hemant, Abhishek  
-- **Frontend Design (UI/UX):** Hemant, Rohit  
-- **Staff Entity Design:** Abhishek  
-- **Course Entity Design:** Anurag, Wande
-- **Course & Staff CRUD Operations:** Rohit, Anurag Wande, Hemant  
-- **Backend Development:** All Team A members collaboratively  
-
 ### 🖼️ Team A – UI Screenshots
 | Landing Page 
 |-------------|
@@ -88,20 +72,6 @@ Each team independently developed their module and ensured seamless integration 
 - Location management  
 - Integration support for the Exam module  
 
-### 👥 Contributors
-| Name | Contribution | Email |
-|------|-------------|-------|
-| Jatin | Student Management (CRUD) | jatinbaheti07@gmail.com |
-| Nithisha | Intake Management & Seat Logic | nithishabollena26@gmail.com |
-| Sunil | Enrollment & Course–Intake Mapping | sunilnellapally@gmail.com |
-| Prajakta | Location Management & Validation | bugadeprajakta26@gmail.com|
-
-### Individual Contributions
-- **Jatin:** Student Management (Add, Edit, View, Delete)  
-- **Nithisha:** Intake Management with seat allocation & OPEN/CLOSED logic  
-- **Sunil:** Student Enrollment & course–intake mapping  
-- **Prajakta:** Location Management with validations  
-
 ### 🖼️ Team B – UI Screenshots
 
 | Add Intake | All Intake |
@@ -130,21 +100,7 @@ Each team independently developed their module and ensured seamless integration 
 ### Responsibilities
 - Exam creation and execution  
 - Exam submission and evaluation  
-- Result processing and display  
-
-### 👥 Contributors
-| Name | Contribution | Email |
-|------|-------------|-------|
-| Anurag | Create & Submit Exam Functionality | anuragkharbade47@gmail.com |
-| Rajeshwari | Start Exam, Entity Design | rajeshwarisonawane231@gmail.com  |
-| Varsha | Result Page & Frontend | varsha.gentechi@gmail.com |
-| Riya | Frontend & Data Handling | riyasingh52109@gmail.com |
-
-### Individual Contributions
-- **Anurag:** Create Exam & Submit Exam functionality (complete backend logic, validations, APIs, integration)  
-- **Rajeshwari:** Start Exam functionality, exam entity design, integration & debugging
-- **Varsha:** Result page development and frontend implementation
-- **Riya:** Frontend development and exam data handling
+- Result processing and display 
 
 ### 🖼️ Team D – UI Screenshots
 | Create Exam | Start Exam |
@@ -173,21 +129,6 @@ Each team independently developed their module and ensured seamless integration 
 - Reports dashboard UI  
 - Aggregated data handling using optimized SQL queries  
 - Backend integration with core modules  
-
-### 👥 Contributors
-| Name | Contribution | Email |
-|------|-------------|-------|
-| Aishwarya | Staff Reports & Workload Mapping | ksbaishwarya@gmail.com |
-| Ankita | Student & Exam Reports | naiduankita21@gmail.com |
-| Pavan | Exam Reports & Statistics | pavanbhumpalli@gmail.com |
-| Sridhar | Course Reports & Dashboard | sridhararasada@gmail.com |
-
-
-### Individual Contributions
-- **Aishwarya:** Staff reports with staff–course–location workload mapping 
-- **Ankita:** Student performance reports and exam reports by student name
-- **Pavan:** Exam-wise reports with pass/fail statistics, average, min, max marks, absentees
-- **Sridhar:** Course reports dashboard (students enrolled, staff assigned, scheduled exams)
 
 ### 🖼️ Team E – UI Screenshots
 | Reports Dashboard | Course Report |
